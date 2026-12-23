@@ -1,0 +1,6 @@
+{
+  "name": "DriverNet",
+  "description": "Smart acting driver network platform for organized driver hiring, live GPS tracking, verified document screening, AI-assisted driver matching, bookings, payments, and service assurance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
